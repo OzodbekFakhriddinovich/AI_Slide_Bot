@@ -5,10 +5,11 @@ A Telegram bot that generates presentations with AI in about one minute. Send a 
 ## Features
 
 - Generate a presentation from a topic directly in Telegram
-- Exports to PowerPoint (.pptx) [add PDF / Word if they work]
-- AI-generated slide content [mention languages, e.g. Uzbek, Russian, English]
+- Illustrated slide decks
+- Full-length referats (essays)
+- Telegram WebApp for creating presentations
+- Exports to PowerPoint (.pptx)
 - User data stored in PostgreSQL
-- [Add other real features, e.g. balance/payment system, themes, templates]
 
 ## Tech Stack
 
@@ -17,7 +18,7 @@ A Telegram bot that generates presentations with AI in about one minute. Send a 
 - Spring Data JPA + PostgreSQL
 - Telegram Bots (telegrambots-spring-boot-starter)
 - Apache POI (PowerPoint generation)
-- Google Cloud AI Platform [change if you use another AI provider]
+- Google Cloud AI Platform
 - OkHttp, Jackson, Lombok
 - Maven
 
@@ -35,7 +36,7 @@ A Telegram bot that generates presentations with AI in about one minute. Send a 
 - JDK 17+
 - PostgreSQL
 - A Telegram bot token from [@BotFather](https://t.me/BotFather)
-- [AI provider credentials]
+- Credentials for the AI service
 
 ### Setup
 
@@ -44,18 +45,7 @@ git clone https://github.com/OzodbekFakhriddinovich/AI_Slide_Bot.git
 cd AI_Slide_Bot
 ```
 
-Set your configuration in `src/main/resources/application.properties`
-(or as environment variables). Never commit real tokens or passwords.
-
-```properties
-telegram.bot.token=YOUR_BOT_TOKEN
-telegram.bot.username=YOUR_BOT_USERNAME
-spring.datasource.url=jdbc:postgresql://localhost:5432/slidebot
-spring.datasource.username=YOUR_DB_USER
-spring.datasource.password=YOUR_DB_PASSWORD
-```
-
-[Check these property names against your real application.properties and fix them.]
+Provide your bot token, database settings and AI credentials through `src/main/resources/application.properties` or environment variables. Never commit real tokens or passwords.
 
 ### Run
 
@@ -65,19 +55,14 @@ spring.datasource.password=YOUR_DB_PASSWORD
 
 ## Roadmap
 
-- [ ] Add unit and integration tests
-- [ ] Improve slide design and themes
-- [ ] Improve Uzbek language support
-- [ ] Clean up and refactor the codebase
-- [ ] [Your own plans]
+-  Add unit and integration tests
+-  Improve slide design and themes
+-  Improve Uzbek language support
+-  Clean up and refactor the codebase
 
 ## Contributing
 
 Issues and pull requests are welcome.
-
-## License
-
-[MIT: add a LICENSE file to the repository]
 
 ## Author
 
